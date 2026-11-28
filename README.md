@@ -15,12 +15,18 @@
 - EDA playground
 - Icarus Verilog
 
-## Simulation
+## Simulation Results
 
+ **1. Generic Timer**
 The timer module was tested using EDA Playground.
 
-[Open Timer Simulation on EDA Playground](https://courses.edaplayground.com/x/c3eG)
+[Open Timer Simulation](https://courses.edaplayground.com/x/c3eG)
 
-Simulation tool: EDA Playground  
-Design file: `rtl/generic_timer.sv`  
-Status: Timer simulation completed; full traffic controller integration is in progress.
+ **2. Junction Controller**
+The junction controller was simulated using Icarus Verilog on EDA Playground. The observed output includes North–South green and yellow phases, East–West green and yellow phases, and all-red intervals.
+
+[Open Junction Controller Simulation](https://courses.edaplayground.com/x/G4qz)
+
+Simulation tool: EDA Playground with Icarus Verilog  
+Current progress: Timer and basic single-junction controller simulations completed. Two-junction integration and advanced features remain in progress.
+
