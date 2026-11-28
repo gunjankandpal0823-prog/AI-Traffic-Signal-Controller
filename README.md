@@ -43,3 +43,11 @@ The top-level integration was simulated using Icarus Verilog on EDA Playground. 
 [Open AMTGC Top-Level Simulation](https://courses.edaplayground.com/x/cA7g)
 
 Note: Emergency override, green-wave coordination, and adaptive traffic timing are not yet implemented in this version.
+
+**5. Emergency Override Test**
+
+The emergency override was tested using Icarus Verilog on EDA Playground. During the test, an emergency signal forced both junctions to display all-red signals. The testbench confirmed that both junctions remained all-red while the emergency signal was active.
+
+[Open AMTGC Emergency Override Simulation](https://courses.edaplayground.com/x/cA7g)
+
+Current Progress: Basic timer, single-junction controller, pedestrian arbiter, top-level integration, and an initial emergency override test have been completed. Full pedestrian integration, green-wave coordination, adaptive traffic timing, and comprehensive verification remain in progress.
