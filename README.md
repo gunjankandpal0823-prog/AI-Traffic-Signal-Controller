@@ -1,19 +1,26 @@
-#AI-Based Traffic signal controller using VLSI
+# AI-Based Traffic signal controller using VLSI
 
-##Project Overview 
+## Project Overview 
 - A smart traffic signal controller designed using Verilog HDL
 
-##Features 
+## Features 
 - Two coordinated traffic junctions
 - North-South and East-west signal sequencing
-- Gree-wave coordination
+- Green-wave coordination
 - Pedestrian crossing support
 - Emergency vehicle priority
 
-##Tools
-- Verilog HDl
+## Tools
+- Verilog HDL
 - EDA playground
 - Icarus Verilog
 
-##Project Status
-Under Development
+## Simulation
+
+The timer module was tested using EDA Playground.
+
+[Open Timer Simulation on EDA Playground](https://courses.edaplayground.com/x/c3eG)
+
+Simulation tool: EDA Playground  
+Design file: `rtl/generic_timer.sv`  
+Status: Timer simulation completed; full traffic controller integration is in progress.
