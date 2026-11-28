@@ -27,6 +27,19 @@ The junction controller was simulated using Icarus Verilog on EDA Playground. Th
 
 [Open Junction Controller Simulation](https://courses.edaplayground.com/x/G4qz)
 
+ **3. Pedestrian Arbiter**
+
+The pedestrian arbiter was simulated using Icarus Verilog on EDA Playground. The test demonstrated alternating grants between Junction A and Junction B when both pedestrian requests remained active.
+
+[Open Pedestrian Arbiter Simulation](https://courses.edaplayground.com/x/ijY3)
+
 Simulation tool: EDA Playground with Icarus Verilog  
 Current progress: Timer and basic single-junction controller simulations completed. Two-junction integration and advanced features remain in progress.
 
+ **4. AMTGC Top-Level Integration**
+
+The top-level integration was simulated using Icarus Verilog on EDA Playground. The test connected two junction controllers and the pedestrian arbiter. The observed output showed both junctions cycling through their basic traffic-light phases and the arbiter granting pedestrian requests.
+
+[Open AMTGC Top-Level Simulation](https://courses.edaplayground.com/x/cA7g)
+
+Note: Emergency override, green-wave coordination, and adaptive traffic timing are not yet implemented in this version.
