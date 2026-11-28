@@ -8,6 +8,7 @@ module junction_controller #(
 )(
     input wire clk,
     input wire reset,
+    input wire emergency,
     output reg [2:0] ns_light,
     output reg [2:0] ew_light
 );
