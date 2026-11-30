@@ -40,7 +40,7 @@ Current progress: Timer and basic single-junction controller simulations complet
 
 The top-level integration was simulated using Icarus Verilog on EDA Playground. The test connected two junction controllers and the pedestrian arbiter. The observed output showed both junctions cycling through their basic traffic-light phases and the arbiter granting pedestrian requests.
 
-[Open AMTGC Top-Level Simulation](https://courses.edaplayground.com/x/cA7g)
+[Open AMTGC Top-Level Simulation](https://courses.edaplayground.com/x/h3yR)
 
 Note: Emergency override, green-wave coordination, and adaptive traffic timing are not yet implemented in this version.
 
