@@ -33,7 +33,7 @@ The pedestrian arbiter was simulated using Icarus Verilog on EDA Playground. The
 
 [Open Pedestrian Arbiter Simulation](https://courses.edaplayground.com/x/ijY3)
 
-Simulation tool: EDA Playground with Icarus Verilog  
+Simulation tool: EDA Playground with Icarus Verilog  a
 Current progress: Timer and basic single-junction controller simulations completed. Two-junction integration and advanced features remain in progress.
 
  **4. AMTGC Top-Level Integration**
