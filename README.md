@@ -79,7 +79,7 @@ The delay is configurable through the `DELAY_CYCLES` parameter.
 - The coordination output reset when Junction A's green signal ended.
 - The standalone testbench reported successful delayed-start and reset checks.
 
-[Open Green-Wave Coordination Simulation](https://courses.edaplayground.com/x/GD9f)
+[Open Green-Wave Coordination Simulation](https://courses.edaplayground.com/x/7GBF)
 
 **Verification note:** The standalone module passed its simulation. The exact configured delay still needs to be verified in the integrated system.
 
