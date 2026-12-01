@@ -92,6 +92,22 @@ The following checks passed in the integrated simulation:
 
 The standalone Green-Wave simulation also passed its configured three-clock-cycle delay check and single-cycle start-pulse check.
 
+## Task 4: Adaptive Timing Integration
+
+**EDA Playground:** https://courses.edaplayground.com/x/d8En
+
+**Adaptive Integration Test:** https://courses.edaplayground.com/x/LzGC
+
+### Verified Results
+- Tested all eight traffic-density levels in the standalone adaptive prototype.
+- Verified minimum green time of 5 cycles and maximum green time of 15 cycles.
+- Tested five density combinations in the adaptive integration prototype.
+- Verified the initial 3-cycle green-wave start offset for all five combinations.
+- Verified emergency all-red and pedestrian grant alternation in the integration test.
+
+### Verification Limitation
+Continuous green-wave synchronization across subsequent cycles with different adaptive green durations and the remaining Task 5 corner cases have not yet been fully verified.
+
 ## Tools and Technologies
 
 - Verilog/SystemVerilog
