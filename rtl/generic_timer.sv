@@ -1,10 +1,14 @@
+
 `timescale 1ns/1ps
-module generic_timer (
+
+module generic_timer #(
+    parameter integer COUNTER_WIDTH = 32
+)(
     input wire clk,
     input wire reset,
     input wire start,
-    input wire [31:0] count_target,
-    output reg [31:0] count,
+    input wire [COUNTER_WIDTH-1:0] count_target,
+    output reg [COUNTER_WIDTH-1:0] count,
     output reg done
 );
 
@@ -15,30 +19,24 @@ module generic_timer (
             count  <= 0;
             done   <= 0;
             active <= 0;
-        end
-        else begin
+        end else begin
             done <= 0;
 
-            if (!active) begin
-                if (start) begin
-                    if (count_target == 0) begin
-                        count  <= 0;
-                        done   <= 1;
-                        active <= 0;
-                    end
-                    else begin
-                        count  <= 0;
-                        active <= 1;
-                    end
-                end
-            end
-            else begin
-                if (count == count_target - 1'b1) begin
-                    count  <= count_target;
-                    done   <= 1;
+            if (!active && start) begin
+                count <= 0;
+
+                if (count_target == 0) begin
+                    done <= 1;
                     active <= 0;
+                end else begin
+                    active <= 1;
                 end
-                else begin
+            end else if (active) begin
+                if (count >= count_target - 1'b1) begin
+                    count <= count_target;
+                    done <= 1;
+                    active <= 0;
+                end else begin
                     count <= count + 1'b1;
                 end
             end
@@ -46,4 +44,3 @@ module generic_timer (
     end
 
 endmodule
-
