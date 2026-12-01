@@ -1,0 +1,27 @@
+# FSM State Diagram — Junction Controller
+
+## Traffic Signal State Flow
+
+```mermaid
+stateDiagram-v2
+    [*] --> NS_GREEN
+    NS_GREEN --> NS_YELLOW
+    NS_YELLOW --> EW_GREEN
+    EW_GREEN --> EW_YELLOW
+    EW_YELLOW --> NS_GREEN
+```
+
+## State Descriptions
+
+| State | North-South signal | East-West signal |
+|---|---|---|
+| NS_GREEN | Green | Red |
+| NS_YELLOW | Yellow | Red |
+| EW_GREEN | Red | Green |
+| EW_YELLOW | Red | Yellow |
+
+## Emergency Handling
+
+When the emergency input is asserted, the controller is expected to force both directions to red. The existing simulation demonstrated both junctions showing all-red during the tested emergency condition.
+
+**Note:** The diagram above represents the normal traffic sequence. Emergency handling is shown separately because it may be implemented as an override rather than a dedicated FSM state. Confirm the exact state names against the committed RTL if the implementation uses different names.
